@@ -2,7 +2,6 @@
   OISHI PAUL — GITHUB PROFILE README
   ELECTRIC GALAXY EDITION
   Theme: Hot Pink × Electric Purple × Cyan × Neon Lime
-  GitHub: oishipaul45-engineer
 -->
 
 <div align="center">
@@ -33,45 +32,18 @@
 
 ## About Me
 
-<table>
-<tr>
-<td width="62%" valign="top">
+### Hey, I'm Oishi! 👋
 
-<h3>Hey, I'm Oishi! 👋</h3>
+I'm an **AI & Data Science student, full-stack builder, and creative developer** who likes making software look and feel anything but ordinary.
 
-<p>I'm an <strong>AI &amp; Data Science student, full-stack builder, and creative developer</strong> who likes making software look and feel anything but ordinary.</p>
+I love the space where **code meets visual storytelling** — from immersive 3D worlds to practical apps and experimental interfaces.
 
-<p>I love the space where <strong>code meets visual storytelling</strong> — from immersive 3D worlds to practical apps and experimental interfaces.</p>
+- 💜 **Creating:** Expressive web experiences and full-stack products.
+- 🪐 **Exploring:** 3D interfaces, AI, and creative coding.
+- ⚡ **Enjoying:** Hackathons, prototypes, and ambitious ideas.
+- 🎨 **Building a venture:** Visual Umami, my creative design initiative.
 
-<ul>
-<li>💜 <strong>Creating:</strong> expressive web experiences and full-stack products</li>
-<li>🪐 <strong>Exploring:</strong> 3D interfaces, AI, and creative coding</li>
-<li>⚡ <strong>Enjoying:</strong> hackathons, prototypes, and ambitious ideas</li>
-<li>🎨 <strong>Building a venture:</strong> Visual Umami, my creative design initiative</li>
-</ul>
-
-<p><strong>My philosophy:</strong> Build things that work. Make them worth remembering.</p>
-
-</td>
-<td width="38%" align="center" valign="middle">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oishipaul45-engineer&layout=compact&hide_border=true&bg_color=131326&title_color=FF5EBC&text_color=E6E6FA&icon_color=00D9FF" width="100%" <h3>⚡ My Development Universe</h3>
-
-<img src="https://skillicons.dev/icons?i=python,ts,js,html,css,react,vite,threejs,fastapi,postgres,sqlite,firebase,git,github,figma,vercel&theme=dark&perline=4" width="90%" alt="My technology stack" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/11_PROJECTS-FF3CAC?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/FULL_STACK-00D9FF?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/AI_EXPLORER-784BA0?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/CREATIVE_DEVELOPER-A7F432?style=for-the-badge" /> />
-
-</td>
-</tr>
-</table>
+**My philosophy:** Build things that work. Make them worth remembering.
 
 <div align="center">
 
@@ -113,7 +85,7 @@
 
 <h3>⌘ GLYPH</h3>
 
-<p>An experimental human-first programming language with its own lexer, parser, AST and interpreter, multilingual syntax, browser-based Studio and creative coding tools.</p>
+<p>An experimental human-first programming language with its own lexer, parser, AST, interpreter, multilingual syntax, browser-based Studio, and creative coding environment.</p>
 
 <p><code>TypeScript</code> <code>React</code> <code>Vite</code> <code>Custom Interpreter</code></p>
 
@@ -130,7 +102,7 @@
 
 <h3>🌱 SECONDLIFE</h3>
 
-<p>A free community-powered platform for donating and requesting useful items, discovering local matches, and giving everyday objects another life without payments.</p>
+<p>A free community-powered platform for donating and requesting useful items, discovering local matches, and giving everyday objects another life without monetary transactions.</p>
 
 <p><code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Three.js</code></p>
 
@@ -310,7 +282,7 @@
 
 <img src="https://github-readme-stats.vercel.app/api?username=oishipaul45-engineer&show_icons=true&hide_border=true&bg_color=131326&title_color=FF5EBC&text_color=E6E6FA&icon_color=00D9FF" height="175" alt="GitHub statistics" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oishipaul45-engineer&layout=compact&hide_border=true&bg_color=131326&title_color=FF5EBC&text_color=E6E6FA&icon_color=00D9FF" height="175" alt="GitHub languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oishipaul45-engineer&layout=compact&hide_border=true&bg_color=131326&title_color=FF5EBC&text_color=E6E6FA" height="175" alt="GitHub languages" />
 
 <br/><br/>
 
