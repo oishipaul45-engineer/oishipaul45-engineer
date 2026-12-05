@@ -55,7 +55,19 @@
 </td>
 <td width="38%" align="center" valign="middle">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oishipaul45-engineer&layout=compact&hide_border=true&bg_color=131326&title_color=FF5EBC&text_color=E6E6FA&icon_color=00D9FF" width="100%" alt="Most-used repository languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oishipaul45-engineer&layout=compact&hide_border=true&bg_color=131326&title_color=FF5EBC&text_color=E6E6FA&icon_color=00D9FF" width="100%" <h3>⚡ My Development Universe</h3>
+
+<img src="https://skillicons.dev/icons?i=python,ts,js,html,css,react,vite,threejs,fastapi,postgres,sqlite,firebase,git,github,figma,vercel&theme=dark&perline=4" width="90%" alt="My technology stack" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/11_PROJECTS-FF3CAC?style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/FULL_STACK-00D9FF?style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/AI_EXPLORER-784BA0?style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/CREATIVE_DEVELOPER-A7F432?style=for-the-badge" /> />
 
 </td>
 </tr>
