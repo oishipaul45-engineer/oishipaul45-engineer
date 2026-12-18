@@ -1,326 +1,177 @@
-<p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Oishi Paul — Shinchan-inspired creative developer profile" />
-</p>
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Oishi — a comic-book-inspired creative developer" /></p>
+
+<p align="center"><strong>AI & DATA SCIENCE STUDENT · FULL-STACK DEVELOPER · UI/UX DESIGNER</strong><br/>Kolkata, India · <a href="https://oishipaul.vercel.app">Portfolio</a> · <a href="https://github.com/oishipaul45-engineer?tab=repositories">Repositories</a></p>
+
+<div align="center">
+
+# THE OISHI COMIC-VERSE
+### Curious by default. Creative by accident. Developer on purpose.
+
+*Every great idea starts with a “what if…?” and probably ends with 37 browser tabs.*
+
+</div>
+
+---
 
 <table>
 <tr>
-<td width="34%" align="center" valign="middle">
-  <img src="assets/mascot.svg" width="250" alt="My Shinchan-inspired character and tiny robot sidekick" />
-</td>
-<td width="66%" valign="middle">
+<td width="42%" align="center" valign="middle"><img src="assets/mascot.svg" width="100%" alt="Original mischievous cartoon character and tiny robot sidekick"/></td>
+<td valign="middle">
 
-### Hey, I'm Oishi.
+## PANEL 01 — THE MAIN CHARACTER
 
-I'm an **AI & Data Science student, creative developer, and full-stack builder** from Kolkata, India.
+Hey! I'm **Oishi** — an AI & Data Science student, creative developer, and full-stack builder from Kolkata.
 
-I like building things with the energy of a Shinchan episode: curious, colourful, a little chaotic, and never boring. I work where **engineering meets visual storytelling** — making useful products and expressive interfaces.
+I love the playful, unpredictable energy of a Shinchan episode: bold ideas, expressive details, unexpected turns, and absolutely no patience for boring interfaces.
 
-- **Building:** full-stack apps, AI-powered tools, and interactive web experiences.
-- **Exploring:** creative coding, 3D interfaces, and human-centred design.
-- **Creating:** Visual Umami, my design-focused creative initiative.
+I work at the intersection of **engineering and visual storytelling** — turning ambitious ideas into useful products with personality.
 
-*A little mischief. A lot of making.*
+- **Building:** full-stack apps, AI-powered tools, and interactive experiences.
+- **Exploring:** creative coding, 3D web, accessibility, and human-centred design.
+- **Making:** Visual Umami, my design-focused creative initiative.
 
-<p>
-  <a href="https://oishipaul.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-FFD400?style=flat-square&labelColor=FFD400&color=FFD400" alt="Portfolio" /></a>
-  <a href="https://github.com/oishipaul45-engineer?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-FFD400?style=flat-square&labelColor=FFD400&color=FFD400" alt="Projects" /></a>
-  <a href="https://github.com/oishipaul45-engineer"><img src="https://img.shields.io/badge/GITHUB-FFD400?style=flat-square&labelColor=FFD400&color=FFD400" alt="GitHub" /></a>
-</p>
+> “Can it work beautifully *and* look unforgettable?” — me, every single time.
 
 </td>
 </tr>
 </table>
 
-<p align="center">
-  <img src="assets/pond.svg" width="100%" alt="My after-school garden pond with koi animation" />
-</p>
+## PANEL 02 — THE PROJECT STORYBOARD
 
----
-
-## Project Galaxy
-
-<div align="center">
-
-### 🚀 Eleven projects. Eleven different worlds.
-
-*Explore what happens when curiosity becomes code.*
-
-</div>
+*Eleven experiments. Different plots. One very curious developer.*
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<p><sub><strong>01 · AI &amp; PROMPT ENGINEERING</strong></sub></p>
+### 01 / AUTOPSY
+**Prompt forensics lab**
 
-<h3>🔬 AUTOPSY</h3>
+Investigates prompts, replays controlled variations, compares responses, and tests evidence-informed reconstructions.
 
-<p>An AI forensic laboratory that dissects prompts, replays controlled variations, compares responses, and tests evidence-informed prompt reconstructions.</p>
+`React` `TypeScript` `FastAPI` `Gemini`
 
-<p><code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>Gemini</code> <code>SQLite</code></p>
-
-<a href="https://github.com/oishipaul45-engineer/AUTOPSY"><img src="https://img.shields.io/badge/CODE-FF3CAC?style=for-the-badge&logo=github&logoColor=white" alt="AUTOPSY code" /></a>
-<a href="https://autopsy-psi.vercel.app/"><img src="https://img.shields.io/badge/LIVE-00BCEB?style=for-the-badge&logo=vercel&logoColor=white" alt="AUTOPSY live" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-<p><sub><strong>02 · PROGRAMMING LANGUAGE &amp; DEVELOPER TOOLS</strong></sub></p>
-
-<h3>⌘ GLYPH</h3>
-
-<p>An experimental human-first programming language with its own lexer, parser, AST, interpreter, multilingual syntax, browser-based Studio, and creative coding environment.</p>
-
-<p><code>TypeScript</code> <code>React</code> <code>Vite</code> <code>Custom Interpreter</code></p>
-
-<a href="https://github.com/oishipaul45-engineer/GLYPH"><img src="https://img.shields.io/badge/CODE-FF3CAC?style=for-the-badge&logo=github&logoColor=white" alt="GLYPH code" /></a>
-<a href="https://glyph-studio-ten.vercel.app/"><img src="https://img.shields.io/badge/LIVE-00BCEB?style=for-the-badge&logo=vercel&logoColor=white" alt="GLYPH live" /></a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<p><sub><strong>03 · SOCIAL IMPACT &amp; COMMUNITY SHARING</strong></sub></p>
-
-<h3>🌱 SECONDLIFE</h3>
-
-<p>A free community-powered platform for donating and requesting useful items, discovering local matches, and giving everyday objects another life without monetary transactions.</p>
-
-<p><code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Three.js</code></p>
-
-<a href="https://github.com/oishipaul45-engineer/SecondLife"><img src="https://img.shields.io/badge/CODE-FF3CAC?style=for-the-badge&logo=github&logoColor=white" alt="SecondLife code" /></a>
-<a href="https://secondlife-web-iota.vercel.app/"><img src="https://img.shields.io/badge/LIVE-00BCEB?style=for-the-badge&logo=vercel&logoColor=white" alt="SecondLife live" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-<p><sub><strong>04 · MUSIC &amp; DIGITAL EXPERIENCES</strong></sub></p>
-
-<h3>🎧 SONORA</h3>
-
-<p>A modern music streaming experience with an engaging interface and a focus on the listening journey.</p>
-
-<p><code>TypeScript</code> <code>Music</code> <code>Frontend</code></p>
-
-<a href="https://github.com/oishipaul45-engineer/sonora"><img src="https://img.shields.io/badge/CODE-FF3CAC?style=for-the-badge&logo=github&logoColor=white" alt="Sonora code" /></a>
-<a href="https://sonora-two-psi.vercel.app"><img src="https://img.shields.io/badge/LIVE-00BCEB?style=for-the-badge&logo=vercel&logoColor=white" alt="Sonora live" /></a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<p><sub><strong>05 · PEER-TO-PEER LEARNING</strong></sub></p>
-
-<h3>🧠 SKILLORBIT</h3>
-
-<p>A skill exchange platform where people discover others, share what they know, and request learning sessions.</p>
-
-<p><code>HTML</code> <code>EdTech</code> <code>Collaboration</code></p>
-
-<a href="https://github.com/oishipaul45-engineer/SkillOrbit"><img src="https://img.shields.io/badge/CODE-FF3CAC?style=for-the-badge&logo=github&logoColor=white" alt="SkillOrbit code" /></a>
-<a href="https://oishipaul45-engineer.github.io/SkillOrbit/"><img src="https://img.shields.io/badge/LIVE-00BCEB?style=for-the-badge&logo=vercel&logoColor=white" alt="SkillOrbit live" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-<p><sub><strong>06 · FINANCIAL DATA VISUALIZATION</strong></sub></p>
-
-<h3>📊 FINOVA</h3>
-
-<p>A futuristic financial analytics dashboard blending readable data displays with an expressive interface.</p>
-
-<p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Firebase</code></p>
-
-<a href="https://github.com/oishipaul45-engineer/Finova-Financial-Dashboard"><img src="https://img.shields.io/badge/CODE-FF3CAC?style=for-the-badge&logo=github&logoColor=white" alt="Finova code" /></a>
-<a href="https://finova-a6602.web.app/"><img src="https://img.shields.io/badge/LIVE-00BCEB?style=for-the-badge&logo=vercel&logoColor=white" alt="Finova live" /></a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<p><sub><strong>07 · 3D CAMPUS DISCOVERY</strong></sub></p>
-
-<h3>🏛️ CAMPVERSE</h3>
-
-<p>An interactive campus discovery concept exploring how 3D navigation can make digital spaces more engaging.</p>
-
-<p><code>React</code> <code>TypeScript</code> <code>Vite</code> <code>3D</code></p>
-
-<a href="https://github.com/oishipaul45-engineer/Campverse"><img src="https://img.shields.io/badge/CODE-FF3CAC?style=for-the-badge&logo=github&logoColor=white" alt="Campverse code" /></a>
-<a href="https://campverse-d5016.web.app"><img src="https://img.shields.io/badge/LIVE-00BCEB?style=for-the-badge&logo=vercel&logoColor=white" alt="Campverse live" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-<p><sub><strong>08 · A PERSONAL UNIVERSE</strong></sub></p>
-
-<h3>🪐 AETHERA</h3>
-
-<p>An immersive 3D universe designed to organize ideas, thoughts, notes, projects, and goals in a different way.</p>
-
-<p><code>JavaScript</code> <code>3D Web</code> <code>Productivity</code></p>
-
-<a href="https://github.com/oishipaul45-engineer/AETHERA"><img src="https://img.shields.io/badge/CODE-FF3CAC?style=for-the-badge&logo=github&logoColor=white" alt="Aethera code" /></a>
-<a href="https://aethera-library.vercel.app/"><img src="https://img.shields.io/badge/LIVE-00BCEB?style=for-the-badge&logo=vercel&logoColor=white" alt="Aethera live" /></a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<p><sub><strong>09 · EXPERIMENTAL FINTECH</strong></sub></p>
-
-<h3>💳 VYRA</h3>
-
-<p>A bold fintech experiment blending interactive payment simulations, money insights, 3D design, and fluid animation.</p>
-
-<p><code>React</code> <code>TypeScript</code> <code>Three.js</code> <code>Fintech</code></p>
-
-<a href="https://github.com/oishipaul45-engineer/VYRA"><img src="https://img.shields.io/badge/CODE-FF3CAC?style=for-the-badge&logo=github&logoColor=white" alt="VYRA code" /></a>
-<a href="https://vyra-production-adbf19d0.up.railway.app/"><img src="https://img.shields.io/badge/LIVE-00BCEB?style=for-the-badge&logo=vercel&logoColor=white" alt="VYRA live" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-<p><sub><strong>10 · IDENTITY &amp; CAREER WORKSPACE</strong></sub></p>
-
-<h3>✨ CREDORA</h3>
-
-<p>A professional identity workspace for managing skills, presenting a profile, and exploring career development.</p>
-
-<p><code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>Python</code></p>
-
-<a href="https://github.com/oishipaul45-engineer/Credora"><img src="https://img.shields.io/badge/CODE-FF3CAC?style=for-the-badge&logo=github&logoColor=white" alt="Credora code" /></a>
-<a href="https://credora-connect.vercel.app/"><img src="https://img.shields.io/badge/LIVE-00BCEB?style=for-the-badge&logo=vercel&logoColor=white" alt="Credora live" /></a>
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2" align="center" valign="top">
-
-<p><sub><strong>11 · PERSONAL CREATIVE PORTFOLIO</strong></sub></p>
-
-<h3>🌐 WORLDOFOISHI</h3>
-
-<p>My interactive portfolio universe, where projects meet 3D visuals, immersive interactions, and creative storytelling.</p>
-
-<p><code>React</code> <code>TypeScript</code> <code>Three.js</code> <code>Portfolio</code></p>
-
-<a href="https://github.com/oishipaul45-engineer/WorldOfOishi"><img src="https://img.shields.io/badge/CODE-FF3CAC?style=for-the-badge&logo=github&logoColor=white" alt="WorldOfOishi code" /></a>
-<a href="https://oishipaul.vercel.app/"><img src="https://img.shields.io/badge/LIVE-00BCEB?style=for-the-badge&logo=vercel&logoColor=white" alt="WorldOfOishi live" /></a>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/oishipaul45-engineer?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_EVERY_REPOSITORY-A7F432?style=for-the-badge&labelColor=17152E" alt="Browse all repositories" /></a>
-
-</div>
+[CODE](https://github.com/oishipaul45-engineer/AUTOPSY) · [LIVE](https://autopsy-psi.vercel.app/)
 
 ---
 
-## Tech Playground
+### 02 / GLYPH
+**A language with its own voice**
 
-<div align="center">
+An experimental human-first programming language with a lexer, parser, AST, interpreter, multilingual syntax, and browser Studio.
 
-### 💻 Languages
+`TypeScript` `React` `Interpreter`
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,html,css&theme=dark" alt="Python, TypeScript, JavaScript, HTML, CSS" />
-
-### 🪄 Frontend & Creative Web
-
-<img src="https://skillicons.dev/icons?i=react,vite,threejs&theme=dark" alt="React, Vite, Three.js" />
-
-### 🛠️ Backend & Data
-
-<img src="https://skillicons.dev/icons?i=fastapi,sqlite,firebase,postgres&theme=dark" alt="FastAPI, SQLite, Firebase, PostgreSQL" />
-
-### 🎨 Tools & Design
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel&theme=dark" alt="Git, GitHub, VS Code, Figma, Vercel" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/CREATIVE_CODING-FF3CAC?style=flat-square" alt="Creative coding" />
-<img src="https://img.shields.io/badge/3D_EXPERIENCES-784BA0?style=flat-square" alt="3D experiences" />
-<img src="https://img.shields.io/badge/FULL_STACK-00BCEB?style=flat-square" alt="Full stack" />
-<img src="https://img.shields.io/badge/AI_%26_DATA-A7F432?style=flat-square&labelColor=26263B" alt="AI and data" />
-
-</div>
+[CODE](https://github.com/oishipaul45-engineer/GLYPH) · [LIVE](https://glyph-studio-ten.vercel.app/)
 
 ---
 
-## GitHub Activity
+### 03 / UNVOX
+**Every voice matters**
 
-<div align="center">
+An accessibility-first communication concept bringing together SENSE, SOS, multimodal assistance, and communication continuity.
 
-<img src="https://github-readme-stats.vercel.app/api?username=oishipaul45-engineer&show_icons=true&hide_border=true&bg_color=131326&title_color=FF5EBC&text_color=E6E6FA&icon_color=00D9FF" height="175" alt="GitHub statistics" />
+`React` `TypeScript` `FastAPI` `AI`
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oishipaul45-engineer&layout=compact&hide_border=true&bg_color=131326&title_color=FF5EBC&text_color=E6E6FA" height="175" alt="GitHub languages" />
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=oishipaul45-engineer&hide_border=true&background=131326&ring=FF3CAC&fire=00D9FF&currStreakLabel=FF5EBC&sideLabels=E6E6FA&dates=A9A9CB&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=oishipaul45-engineer&bg_color=131326&color=FF5EBC&line=00D9FF&point=A7F432&area=true&area_color=784BA0&hide_border=true" width="100%" alt="GitHub activity graph" />
-
-<sub>Stats are generated by third-party services and may occasionally be unavailable.</sub>
-
-</div>
+[CODE](https://github.com/oishipaul45-engineer/UNVOX)
 
 ---
 
-## Visual Umami
+### 04 / SECONDLIFE
+**Good things deserve another life**
 
-<div align="center">
+A community-powered platform for donating and requesting useful items, discovering local matches, and reducing waste.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF3CAC,50:784BA0,100:2B86C5&height=115&section=header&text=VISUAL%20UMAMI&fontSize=35&fontColor=FFFFFF&fontAlignY=40&desc=MORE%20THAN%20VISUALS.%20AN%20EXPERIENCE.&descSize=13&descAlignY=75" width="100%" alt="Visual Umami — creative studio" />
+`React` `FastAPI` `PostgreSQL` `Three.js`
 
-### My creative venture, where design meets development.
+[CODE](https://github.com/oishipaul45-engineer/SecondLife) · [LIVE](https://secondlife-web-iota.vercel.app/)
 
-</div>
+---
 
-I'm building **Visual Umami** as a creative initiative bringing together striking design, visual storytelling, and frontend engineering.
+### 05 / SONORA
+**A more expressive listening experience**
 
-<table>
-<tr>
-<td width="50%" align="center">
+A modern music streaming interface focused on the listening journey.
 
-<h3>🎭 Branding &amp; Logos</h3>
-<p>Visual identities, concepts, and brand expression.</p>
+`TypeScript` `Frontend`
 
-</td>
-<td width="50%" align="center">
+[CODE](https://github.com/oishipaul45-engineer/sonora) · [LIVE](https://sonora-two-psi.vercel.app)
 
-<h3>📰 Posters &amp; Brochures</h3>
-<p>Promotional visuals and thoughtful layouts.</p>
+---
 
-</td>
-</tr>
+### 06 / SKILLORBIT
+**Knowledge goes both ways**
 
-<tr>
-<td width="50%" align="center">
+A skill-exchange platform where people discover others, share what they know, and request learning sessions.
 
-<h3>🌐 Frontend Experiences</h3>
-<p>Creative websites and interactive interfaces.</p>
+`HTML` `EdTech` `Collaboration`
+
+[CODE](https://github.com/oishipaul45-engineer/SkillOrbit) · [LIVE](https://oishipaul45-engineer.github.io/SkillOrbit/)
 
 </td>
-<td width="50%" align="center">
+<td width="50%" valign="top">
 
-<h3>✨ Digital Creativity</h3>
-<p>Where visual experiments become digital products.</p>
+### 07 / FINOVA
+**Make financial data feel human**
+
+A financial analytics dashboard blending readable data displays with an expressive interface.
+
+`HTML` `CSS` `JavaScript` `Firebase`
+
+[CODE](https://github.com/oishipaul45-engineer/Finova-Financial-Dashboard) · [LIVE](https://finova-a6602.web.app/)
+
+---
+
+### 08 / CAMPVERSE
+**Campus, but make it explorable**
+
+An interactive campus discovery concept exploring 3D navigation and digital spaces.
+
+`React` `TypeScript` `Three.js`
+
+[CODE](https://github.com/oishipaul45-engineer/Campverse) · [LIVE](https://campverse-d5016.web.app)
+
+---
+
+### 09 / AETHERA
+**Give your thoughts a universe**
+
+An immersive 3D space for organizing ideas, notes, projects, and goals.
+
+`JavaScript` `3D Web` `Productivity`
+
+[CODE](https://github.com/oishipaul45-engineer/AETHERA) · [LIVE](https://aethera-library.vercel.app/)
+
+---
+
+### 10 / VYRA
+**A different flow for money**
+
+A fintech experiment blending interactive payment simulations, money insights, 3D design, and fluid animation.
+
+`React` `TypeScript` `Three.js`
+
+[CODE](https://github.com/oishipaul45-engineer/VYRA) · [LIVE](https://vyra-production-adbf19d0.up.railway.app/)
+
+---
+
+### 11 / CREDORA
+**Skills, identity, direction**
+
+A professional identity workspace for managing skills, presenting a profile, and exploring career development.
+
+`React` `TypeScript` `FastAPI` `Python`
+
+[CODE](https://github.com/oishipaul45-engineer/Credora) · [LIVE](https://credora-connect.vercel.app/)
+
+---
+
+### BONUS / WORLDOFOISHI
+**My portfolio, my playground**
+
+An interactive portfolio where projects meet 3D visuals, immersive interactions, and creative storytelling.
+
+[CODE](https://github.com/oishipaul45-engineer/WorldOfOishi) · [LIVE](https://oishipaul.vercel.app/)
 
 </td>
 </tr>
@@ -328,21 +179,58 @@ I'm building **Visual Umami** as a creative initiative bringing together strikin
 
 ---
 
+## PANEL 03 — THE TOOLBOX
+
 <div align="center">
 
-### ✨ Let's build something unforgettable.
+**Languages**  
+<img src="https://skillicons.dev/icons?i=python,ts,js,html,css&theme=light" alt="Python, TypeScript, JavaScript, HTML, CSS"/>
 
-I enjoy connecting with people who care about **code, design, technology, and ambitious ideas.**
+**Frontend & creative web**  
+<img src="https://skillicons.dev/icons?i=react,vite,threejs&theme=light" alt="React, Vite, Three.js"/>
 
-<a href="https://oishipaul.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_MY_WORLD-FF3CAC?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore portfolio" /></a>
-<a href="https://github.com/oishipaul45-engineer"><img src="https://img.shields.io/badge/CONNECT_ON_GITHUB-784BA0?style=for-the-badge&logo=github&logoColor=white" alt="Connect on GitHub" /></a>
+**Backend & data**  
+<img src="https://skillicons.dev/icons?i=fastapi,sqlite,firebase,postgres&theme=light" alt="FastAPI, SQLite, Firebase, PostgreSQL"/>
 
-<br/><br/>
+**Tools & design**  
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel&theme=light" alt="Git, GitHub, VS Code, Figma, Vercel"/>
 
-**“Not just functional. Unforgettable.”**
+</div>
 
-<br/>
+## PANEL 04 — VISUAL UMAMI
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B86C5,55:784BA0,100:FF3CAC&height=125&section=footer" width="100%" alt="Colorful footer" />
+**A little studio for big visual appetites.**
+
+I'm building **Visual Umami** as a creative initiative where branding, posters, brochures, digital experiences, and frontend engineering meet.
+
+- Brand identities and logo concepts
+- Posters, brochures, and campaign visuals
+- Creative websites and expressive interfaces
+- Digital experiments that turn into products
+
+---
+
+## PANEL 05 — THE CONTRIBUTION WALL
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=oishipaul45-engineer&show_icons=true&hide_border=true&bg_color=fff4d6&title_color=e94b3c&text_color=211d1b&icon_color=22527a" height="165" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oishipaul45-engineer&layout=compact&hide_border=true&bg_color=fff4d6&title_color=e94b3c&text_color=211d1b" height="165" alt="Most used languages"/>
+
+<img src="https://streak-stats.demolab.com?user=oishipaul45-engineer&hide_border=true&background=fff4d6&ring=e94b3c&fire=f7c83f&currStreakLabel=22527a&sideLabels=211d1b&dates=655f59&currStreakNum=211d1b&sideNums=211d1b" alt="GitHub contribution streak"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### TO BE CONTINUED…
+
+**I like my code clean, my ideas loud, and my interfaces a little unexpected.**
+
+[EXPLORE MY PORTFOLIO](https://oishipaul.vercel.app) · [BROWSE MY PROJECTS](https://github.com/oishipaul45-engineer?tab=repositories)
+
+*Thanks for reading this episode. The next one is already in development.*
 
 </div>
