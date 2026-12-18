@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+<rect width="600" height="420" rx="18" fill="#fff2cf"/><path d="M0 315L600 285V420H0Z" fill="#ffd43b"/>
+<text x="28" y="45" font-family="Arial Black,Impact,sans-serif" font-size="22" fill="#ed4938">MEET OISHI: PROFESSIONAL IDEA DISTURBER</text>
+<g transform="translate(150 42)">
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0;0 4;0 0" dur="2s" repeatCount="indefinite"/>
+<g stroke="#211d1b" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+<path d="M76 86Q62 20 139 7Q225 -3 250 69L232 151Q199 183 135 174Q80 165 69 128Z" fill="#f2c49e"/>
+<path d="M70 104Q45 37 108 17Q125 -6 158 12Q194 -5 231 33Q258 62 234 111L215 84Q191 63 166 77Q135 55 113 83Q90 70 70 119Z" fill="#25201e"/>
+<path d="M96 117Q116 101 136 117M171 116Q191 100 211 117" fill="none" stroke-width="10"/>
+<ellipse cx="119" cy="134" rx="8" ry="12" fill="#211d1b" stroke="none"/><ellipse cx="191" cy="133" rx="8" ry="12" fill="#211d1b" stroke="none"/>
+<path d="M143 154Q168 175 194 151" fill="none" stroke-width="6"/>
+<path d="M73 182Q150 160 235 184L262 307Q157 331 45 305Z" fill="#ed4938"/>
+<path d="M56 205L13 251L35 270L99 228" fill="none" stroke-width="18"/>
+<path d="M246 205L292 245L270 266L207 227" fill="none" stroke-width="18"><animate attributeName="d" values="M246 205L292 245L270 266L207 227;M246 205L310 210L298 235L207 227;M246 205L292 245L270 266L207 227" dur="1s" repeatCount="indefinite"/></path>
+<path d="M79 305L67 348L121 348L141 313M188 314L207 350L258 347L226 301" fill="#ffd43b"/>
+<path d="M63 350Q95 333 127 351L140 367H48ZM205 351Q237 333 264 351L281 368H204Z" fill="#fff"/>
+</g></g></g>
+<g transform="translate(425 145)"><path d="M0 0Q-10 -55 38 -58H120Q155 -58 145 -18L130 15L115 -4H35Q0 5 0 0Z" fill="#fff" stroke="#211d1b" stroke-width="5"/><text x="30" y="-20" font-family="Arial Black,Impact,sans-serif" font-size="24" fill="#ed4938">HEY!</text><animateTransform attributeName="transform" type="translate" values="425 145;425 132;425 145" dur="1.6s" repeatCount="indefinite"/></g>
+<g transform="translate(420 275)" stroke="#211d1b" stroke-width="5"><rect width="115" height="95" rx="22" fill="#ffd43b"/><rect x="13" y="16" width="89" height="48" rx="13" fill="#1e2730"/><circle cx="38" cy="38" r="7" fill="#fff2cf" stroke="none"/><circle cx="77" cy="38" r="7" fill="#fff2cf" stroke="none"/><path d="M40 52Q57 65 77 52" fill="none" stroke="#fff2cf" stroke-width="4"/><path d="M58 0V-20" fill="none"/><circle cx="58" cy="-26" r="8" fill="#ed4938"/><animateTransform attributeName="transform" type="rotate" values="0 58 47;-9 58 47;0 58 47;9 58 47;0 58 47" dur="1.5s" repeatCount="indefinite"/></g>
+<text x="25" y="402" font-family="Arial Black,Impact,sans-serif" font-size="19" fill="#211d1b">CURRENT STATUS: ONE MORE IDEA, PLEASE.</text>
+</svg>

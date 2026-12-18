@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#211d1b" opacity=".16"/></pattern></defs>
+<rect width="1200" height="390" rx="18" fill="#fff2cf"/><rect width="1200" height="390" fill="url(#dots)"/>
+<path d="M0 0H730L670 390H0Z" fill="#ffd43b"/><path d="M760 0H1200V390H700Z" fill="#24527a"/>
+<path d="M0 320L1200 270V390H0Z" fill="#ed4938"/>
+<g font-family="Arial Black,Impact,sans-serif" font-weight="900"><text x="55" y="55" font-size="20" letter-spacing="5" fill="#211d1b">THE UNPREDICTABLE DEVELOPER</text><text x="42" y="190" font-size="145" letter-spacing="-8" fill="#211d1b">OISHI!</text><text x="57" y="245" font-size="27" fill="#24527a">CODE. CREATE. CAUSE A LITTLE CHAOS.</text></g>
+<g font-family="monospace" font-size="17" font-weight="bold" letter-spacing="3" fill="#fff2cf"><text x="58" y="355">AI</text><text x="105" y="355">✦</text><text x="132" y="355">FULL-STACK</text><text x="290" y="355">✦</text><text x="318" y="355">UI / UX</text></g>
+<g transform="translate(840 34)">
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0;0 5;0 0" dur="2.6s" repeatCount="indefinite"/>
+<g stroke="#211d1b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 76Q68 18 135 10Q207 0 233 57L218 133Q190 166 132 158Q83 151 73 119Z" fill="#f2c49e"/>
+<path d="M76 95Q49 34 105 19Q120 -1 151 12Q186 -5 218 30Q248 55 222 101L204 76Q181 57 160 69Q132 50 113 76Q92 65 76 111Z" fill="#25201e"/>
+<path d="M102 104Q119 92 136 104M166 103Q184 90 202 104" fill="none" stroke-width="9"/>
+<ellipse cx="120" cy="119" rx="7" ry="10" fill="#211d1b" stroke="none"/><ellipse cx="185" cy="118" rx="7" ry="10" fill="#211d1b" stroke="none"/>
+<path d="M142 139Q164 157 188 137" fill="none" stroke-width="5"/>
+<path d="M83 165Q150 145 221 166L244 265Q157 290 57 263Z" fill="#ed4938"/>
+<path d="M70 185L29 225L48 246L105 212M226 185L268 215L250 238L205 210" fill="none" stroke-width="17"/>
+<path d="M84 264L75 318L121 318L137 273M183 274L201 319L246 316L218 261" fill="#ffd43b"/>
+<path d="M72 320Q101 306 127 322L137 336H60ZM199 321Q229 307 252 321L267 337H198Z" fill="#fff"/>
+</g>
+</g></g>
+<g transform="translate(1050 210)" stroke="#211d1b" stroke-width="5"><rect width="100" height="86" rx="20" fill="#ffd43b"/><rect x="12" y="14" width="76" height="43" rx="12" fill="#1e2730"/><circle cx="34" cy="33" r="6" fill="#fff2cf" stroke="none"/><circle cx="66" cy="33" r="6" fill="#fff2cf" stroke="none"/><path d="M35 47Q50 57 66 47" fill="none" stroke="#fff2cf" stroke-width="4"/><path d="M50 0V-17" fill="none"/><circle cx="50" cy="-23" r="8" fill="#ed4938"/><animateTransform attributeName="transform" type="rotate" values="0 50 43;-7 50 43;0 50 43;7 50 43;0 50 43" dur="1.8s" repeatCount="indefinite"/></g>
+<g font-family="Arial Black,Impact,sans-serif" font-size="26" fill="#211d1b" stroke="#fff2cf" stroke-width="5" paint-order="stroke"><g transform="translate(725 65)"><path d="M0 0L12 28L42 40L12 52L0 82L-12 52L-42 40L-12 28Z" fill="#ffd43b"><animateTransform attributeName="transform" type="rotate" values="0;18;0;-18;0" dur="2s" repeatCount="indefinite"/></path></g><g transform="translate(1090 65)"><text x="-20" y="0">!</text><animate attributeName="opacity" values="1;.2;1" dur=".8s" repeatCount="indefinite"/></g></g>
+<g transform="translate(770 310)"><path d="M0 0Q-18 -48 28 -53H180Q220 -53 211 -10L190 28L174 4H28Q0 4 0 0Z" fill="#fff2cf" stroke="#211d1b" stroke-width="5"/><text x="25" y="-16" font-family="Arial Black,Impact,sans-serif" font-size="25" fill="#ed4938">LET'S BUILD!</text><animateTransform attributeName="transform" type="translate" values="770 310;770 298;770 310" dur="2.4s" repeatCount="indefinite"/></g>
+</svg>

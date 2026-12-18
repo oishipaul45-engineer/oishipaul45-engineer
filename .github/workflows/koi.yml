@@ -1,0 +1,32 @@
+name: Koi Pond
+on:
+  schedule:
+    - cron: "20 0 * * *"
+  workflow_dispatch:
+  push:
+    paths: [.github/workflows/koi.yml]
+permissions:
+  contents: write
+concurrency: koi-pond
+jobs:
+  koi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: yalongwastaken/git-koi@v1
+        with:
+          body: gold
+          size: 768x256
+          scale: 1
+          output-dir: koi
+          readme-path: README.md
+      - name: Compose pond artwork
+        run: python3 scripts/pond.py
+      - name: Commit updated koi pond
+        run: |
+          git add koi/koi.gif assets/pond.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git commit -m "chore: refresh profile koi pond"
+          git push
