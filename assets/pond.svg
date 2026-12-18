@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300">
-<defs><linearGradient id="w" x2="0" y2="1"><stop stop-color="#176f77"/><stop offset="1" stop-color="#092f49"/></linearGradient><radialGradient id="l"><stop stop-color="#8bd8ce" stop-opacity=".28"/><stop offset="1" stop-color="#8bd8ce" stop-opacity="0"/></radialGradient><clipPath id="c"><rect width="1000" height="300" rx="18"/></clipPath></defs>
-<g clip-path="url(#c)"><rect width="1000" height="300" fill="url(#w)"/><ellipse cx="500" cy="140" rx="410" ry="190" fill="url(#l)"/>
-<g fill="none" stroke="#b4e9df" stroke-width="1.5" opacity=".35"><path d="M80 95q45-12 90 0t90 0M690 220q50-14 100 0t100 0M360 52q34-9 68 0t68 0"/></g>
-<g fill="#2f8f4e" stroke="#174e38" stroke-width="2"><path d="M75 300Q100 210 135 160Q154 225 75 300Z"/><path d="M105 300Q145 215 190 185Q180 255 105 300Z"/><path d="M925 300Q890 215 855 160Q836 225 925 300Z"/><path d="M895 300Q855 215 810 185Q820 255 895 300Z"/></g>
-<g fill="#ffb3cc" stroke="#fff" stroke-opacity=".4"><circle cx="135" cy="160" r="9"/><circle cx="855" cy="160" r="9"/></g>
-<g transform="translate(365 120)"><path d="M0 28Q70-20 160 15Q190 28 205 45Q180 66 145 70Q60 82 0 28Z" fill="#fff7e8" stroke="#e4a04b" stroke-width="4"/><path d="M8 28L-42-5L-28 30L-42 64Z" fill="#e4a04b" stroke="#e4a04b" stroke-width="3"/><path d="M72 2q-15 28 0 54M125 5q-14 25 0 48" stroke="#e36c54" stroke-width="14" fill="none"/><circle cx="177" cy="35" r="5" fill="#142e3a"/></g>
-<g transform="translate(650 180) scale(.72)"><path d="M0 28Q70-20 160 15Q190 28 205 45Q180 66 145 70Q60 82 0 28Z" fill="#fff7e8" stroke="#e4a04b" stroke-width="4"/><path d="M8 28L-42-5L-28 30L-42 64Z" fill="#e4a04b" stroke="#e4a04b" stroke-width="3"/><path d="M72 2q-15 28 0 54M125 5q-14 25 0 48" stroke="#e4a04b" stroke-width="14" fill="none"/><circle cx="177" cy="35" r="5" fill="#142e3a"/></g>
-</g><rect x="1.5" y="1.5" width="997" height="297" rx="17" fill="none" stroke="#FFD400" stroke-width="3"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250">
+<defs><linearGradient id="p" x2="0" y2="1"><stop stop-color="#7db9a2"/><stop offset="1" stop-color="#275e61"/></linearGradient><pattern id="d" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" opacity=".18"/></pattern></defs>
+<rect width="1000" height="250" rx="14" fill="#fff4d6"/><rect x="7" y="7" width="986" height="236" rx="10" fill="url(#p)"/><rect x="7" y="7" width="986" height="236" rx="10" fill="url(#d)"/>
+<g fill="#2f7550" stroke="#174e38" stroke-width="2"><path d="M20 243Q48 148 91 117Q91 189 20 243ZM42 243Q99 161 145 155Q125 214 42 243ZM970 243Q927 148 884 117Q884 189 970 243ZM948 243Q891 161 845 155Q865 214 948 243Z"/></g>
+<g fill="#ffd66b"><circle cx="86" cy="130" r="8"/><circle cx="912" cy="129" r="8"/><circle cx="128" cy="165" r="6"/><circle cx="870" cy="165" r="6"/></g>
+<g fill="none" stroke="#d7f0d8" opacity=".55" stroke-width="2"><path d="M210 70q50-12 100 0t100 0M620 185q45-10 90 0t90 0"/></g>
+<g transform="translate(360 91)"><path d="M0 28Q70-20 160 15Q190 28 205 45Q180 66 145 70Q60 82 0 28Z" fill="#fff7e8" stroke="#e4a04b" stroke-width="4"/><path d="M8 28L-42-5L-28 30L-42 64Z" fill="#e4a04b"/><path d="M72 2q-15 28 0 54M125 5q-14 25 0 48" stroke="#e36c54" stroke-width="14" fill="none"/><circle cx="177" cy="35" r="5" fill="#142e3a"/></g>
+<g transform="translate(635 135) scale(.55)"><path d="M0 28Q70-20 160 15Q190 28 205 45Q180 66 145 70Q60 82 0 28Z" fill="#fff7e8" stroke="#e4a04b" stroke-width="4"/><path d="M8 28L-42-5L-28 30L-42 64Z" fill="#e4a04b"/><path d="M72 2q-15 28 0 54" stroke="#e36c54" stroke-width="14" fill="none"/><circle cx="177" cy="35" r="5" fill="#142e3a"/></g>
+<g font-family="monospace" font-weight="bold" fill="#fff4d6" letter-spacing="3"><text x="32" y="42" font-size="13">THE AFTER-SCHOOL POND CLUB</text><text x="820" y="224" font-size="10">EST. OISHI</text></g>
+<rect x="7" y="7" width="986" height="236" rx="10" fill="none" stroke="#f7c83f" stroke-width="3"/>
+</svg>
