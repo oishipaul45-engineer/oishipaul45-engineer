@@ -3,23 +3,44 @@
 </p>
 
 <p align="center">
-  <strong>B.Tech student at Meghnad Saha Institute of Technology · Kolkata, India</strong>
+  <strong>B.Tech student in AI &amp; Data Science</strong> · Meghnad Saha Institute of Technology · Kolkata, India
 </p>
 
-I study **AI and Data Science** and explore machine learning with Python. When I’m away from my code, I design posters for college events. Every poster and dashboard I make starts with one question — *what should catch your eye first?*
+I design posters for college events and build web apps. In both, I care about what catches your eye first. For **UNVOX**, it’s the tools that help someone communicate. For **SONORA**, it’s the next song.
 
 <p align="center">
-  <img src="./toolbox.png" width="85%" alt="My toolkit includes Python, HTML, CSS, JavaScript and Firebase." />
+  <img src="./toolbox.png" width="89%" alt="Python, React, TypeScript, JavaScript, Node.js, PostgreSQL, Firebase, HTML and CSS" />
 </p>
 
-### ⭐ [Finova](https://github.com/oishipaul45-engineer/Finova-Financial-Dashboard) · Financial dashboard
-
-In Finova, I use summary cards to show the key numbers and charts to show how they change over time. Electric blue draws your eye to the data against a dark background.
+<h2 align="center">Project dashboard</h2>
 
 <p align="center">
-  <a href="https://github.com/oishipaul45-engineer/Finova-Financial-Dashboard"><strong>View Finova ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/oishipaul45-engineer?tab=repositories">More projects</a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/oishi-paul-328a37399/">LinkedIn</a>
+  <a href="https://github.com/oishipaul45-engineer/AUTOPSY"><img src="./project-autopsy.svg" width="354" alt="AUTOPSY — AI prompt testing and debugging" /></a>
+  <a href="https://github.com/oishipaul45-engineer/GLYPH"><img src="./project-glyph.svg" width="354" alt="GLYPH — Multilingual programming studio" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/oishipaul45-engineer/MEDNEXUS"><img src="./project-mednexus.svg" width="354" alt="MEDNEXUS — Medicine supply forecasting" /></a>
+  <a href="https://github.com/oishipaul45-engineer/VERIDICT"><img src="./project-veridict.svg" width="354" alt="VERIDICT — Indian stock market research" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/oishipaul45-engineer/VYRA"><img src="./project-vyra.svg" width="354" alt="VYRA — 3D payment simulator" /></a>
+  <a href="https://github.com/oishipaul45-engineer/sonora"><img src="./project-sonora.svg" width="354" alt="SONORA — Music streaming and playlists" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/oishipaul45-engineer/SecondLife"><img src="./project-secondlife.svg" width="354" alt="SecondLife — Community giving and reuse" /></a>
+  <a href="https://github.com/oishipaul45-engineer/Credora"><img src="./project-credora.svg" width="354" alt="Credora — Skills and career planning" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/oishipaul45-engineer/UNVOX"><img src="./project-unvox.svg" width="354" alt="UNVOX — AI tools for accessible communication" /></a>
+  <a href="https://github.com/oishipaul45-engineer/Finova-Financial-Dashboard"><img src="./project-finova.svg" width="354" alt="Finova — Financial analytics dashboard" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/oishipaul45-engineer?tab=repositories"><strong>Browse all repositories ↗</strong></a>
 </p>
 
 <p align="center">
@@ -29,6 +50,5 @@ In Finova, I use summary cards to show the key numbers and charts to show how th
 <details>
   <summary>🐞 Where did the bug go?</summary>
 
-  <p>Straight to the next commit. It left me a note.</p>
-  <blockquote>“Thanks for the ride. You missed a semicolon.”</blockquote>
+  <p>It took a yellow taxi across Howrah Bridge. I found it again in the next commit.</p>
 </details>
