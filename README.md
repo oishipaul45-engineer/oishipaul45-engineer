@@ -1,30 +1,21 @@
-<!--
-  OISHI PAUL — GITHUB PROFILE README
-  ELECTRIC GALAXY EDITION
-  Theme: Hot Pink × Electric Purple × Cyan × Neon Lime
--->
-
+<!-- OISHI PAUL | THE LITTLE WORLD README -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF3CAC,45:784BA0,100:2B86C5&height=230&section=header&text=OISHI%20PAUL&fontSize=64&fontColor=FFFFFF&fontAlignY=39&desc=CREATIVE%20DEVELOPER%20%7C%20FULL-STACK%20BUILDER%20%7C%20AI%20EXPLORER&descSize=15&descAlignY=61&animation=fadeIn" width="100%" alt="Oishi Paul — Creative Developer" />
+<img src="./assets/robot-koi-world.svg" width="100%" alt="Oishi's little world: an original pocket robot and animated koi pond" />
 
-### ✦ Turning wild ideas into things you can actually explore.
+### A curious mind, a tiny robot, and a pond full of ideas.
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=23&duration=2800&pause=900&color=FF5EBC&center=true&vCenter=true&width=750&height=54&lines=Design.+Develop.+Disrupt.;I+build+interactive+digital+universes.;Full-stack+logic+meets+creative+chaos.;Making+the+web+feel+alive+%E2%9C%A8" alt="Animated introduction" />
+**AI & Data Science student · Creative developer · Full-stack builder · UI enthusiast**
 
-**B.Tech in Artificial Intelligence & Data Science** · Kolkata, India 🇮🇳
+Kolkata, India 🇮🇳
 
-<a href="https://oishipaul.vercel.app/"><img src="https://img.shields.io/badge/MY_PORTFOLIO-FF3CAC?style=for-the-badge&labelColor=16152B&color=FF3CAC" alt="Portfolio" /></a>
-<a href="https://github.com/oishipaul45-engineer?tab=repositories"><img src="https://img.shields.io/badge/ALL_PROJECTS-00D9FF?style=for-the-badge&labelColor=16152B&color=00D9FF" alt="All projects" /></a>
-<a href="https://github.com/oishipaul45-engineer"><img src="https://img.shields.io/badge/FOLLOW_MY_WORK-A7F432?style=for-the-badge&labelColor=16152B&color=A7F432" alt="GitHub profile" /></a>
+<a href="https://oishipaul.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-26394C?style=for-the-badge&labelColor=26394C&color=55C9B5" alt="Portfolio" /></a>
+<a href="https://github.com/oishipaul45-engineer?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-26394C?style=for-the-badge&labelColor=26394C&color=F18D72" alt="Projects" /></a>
+<a href="https://github.com/oishipaul45-engineer"><img src="https://img.shields.io/badge/SAY_HELLO-26394C?style=for-the-badge&labelColor=26394C&color=F6C94E" alt="GitHub" /></a>
 
-<br/><br/>
+<br/>
 
-<a href="#about-me"><img src="https://img.shields.io/badge/ABOUT-30234F?style=flat-square&logoColor=white" alt="About" /></a>
-<a href="#project-galaxy"><img src="https://img.shields.io/badge/11_PROJECTS-FF3CAC?style=flat-square" alt="Projects" /></a>
-<a href="#tech-playground"><img src="https://img.shields.io/badge/TECH_STACK-2B86C5?style=flat-square" alt="Tech stack" /></a>
-<a href="#github-activity"><img src="https://img.shields.io/badge/ACTIVITY-784BA0?style=flat-square" alt="Activity" /></a>
-<a href="#visual-umami"><img src="https://img.shields.io/badge/VISUAL_UMAMI-EF5DA8?style=flat-square" alt="Visual Umami" /></a>
+[ About ](#about-me) · [ Projects ](#project-galaxy) · [ Tech ](#tech-playground) · [ Activity ](#github-activity) · [ Visual Umami ](#visual-umami)
 
 </div>
 
@@ -32,22 +23,20 @@
 
 ## About Me
 
-### Hey, I'm Oishi! 👋
+Hey, I'm **Oishi**. I like building digital experiences that feel thoughtful, playful, and genuinely useful.
 
-I'm an **AI & Data Science student, full-stack builder, and creative developer** who likes making software look and feel anything but ordinary.
+I move between frontend engineering, full-stack development, AI experiments, and visual design. Sometimes that means a practical community product; sometimes it means an interface with a little more imagination than expected.
 
-I love the space where **code meets visual storytelling** — from immersive 3D worlds to practical apps and experimental interfaces.
+- **I build:** interactive web experiences, full-stack applications, and AI-powered tools.
+- **I explore:** creative coding, 3D interfaces, human-centred design, and data.
+- **I enjoy:** hackathons, ambitious prototypes, and turning unusual ideas into working software.
+- **I create with:** Visual Umami — my design-focused creative initiative.
 
-- 💜 **Creating:** Expressive web experiences and full-stack products.
-- 🪐 **Exploring:** 3D interfaces, AI, and creative coding.
-- ⚡ **Enjoying:** Hackathons, prototypes, and ambitious ideas.
-- 🎨 **Building a venture:** Visual Umami, my creative design initiative.
-
-**My philosophy:** Build things that work. Make them worth remembering.
+*My rule: make it work beautifully, and make the experience worth remembering.*
 
 <div align="center">
 
-**`CREATIVE THINKING`** · **`ENGINEERING`** · **`EXPERIMENTATION`**
+`DESIGN WITH INTENT` · `BUILD WITH CURIOSITY` · `KEEP EXPERIMENTING`
 
 </div>
 
