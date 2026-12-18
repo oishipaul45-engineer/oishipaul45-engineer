@@ -1,18 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
-<rect width="360" height="360" rx="18" fill="#fff4d6"/>
-<path d="M0 0H360V360H0Z" fill="none" stroke="#211c1b" stroke-width="3"/>
-<g fill="#f7c83f" opacity=".65"><circle cx="46" cy="48" r="28"/><circle cx="309" cy="300" r="34"/></g>
-<g transform="translate(49 27)" stroke="#211c1b" stroke-linejoin="round" stroke-linecap="round">
- <path d="M63 80Q53 31 104 17Q154 2 190 34Q215 53 199 95L187 119H75Z" fill="#26201e" stroke-width="7"/>
- <path d="M77 93Q82 54 127 51Q171 51 191 91L184 156Q171 186 130 188Q87 182 76 153Z" fill="#f4c8a0" stroke-width="6"/>
- <path d="M93 108Q109 97 124 108M146 107Q162 96 178 108" fill="none" stroke-width="8"/>
- <ellipse cx="109" cy="122" rx="6" ry="9" fill="#211c1b" stroke="none"/><ellipse cx="162" cy="121" rx="6" ry="9" fill="#211c1b" stroke="none"/>
- <path d="M125 145Q146 161 166 144" fill="none" stroke-width="5"/>
- <path d="M68 188Q129 169 197 189L220 280Q144 305 47 279Z" fill="#e94436" stroke-width="7"/>
- <path d="M54 210L23 247L39 263L83 231M202 210L237 243L220 260L181 232" fill="none" stroke-width="15"/>
- <path d="M81 283L75 309L113 309L123 287M160 288L173 310L210 309L194 280" fill="#f7c83f" stroke-width="6"/>
- <path d="M74 311Q91 301 118 313L125 324H64ZM172 313Q198 301 218 313L229 325H173Z" fill="#fff" stroke-width="5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+<rect width="600" height="420" rx="18" fill="#fff4d6"/><path d="M0 0H600V420H0Z" fill="none" stroke="#211d1b" stroke-width="8"/>
+<path d="M0 315L600 285V420H0Z" fill="#f7c83f"/><g fill="#e94b3c" font-family="Arial Black,Impact,sans-serif" font-weight="900"><text x="30" y="52" font-size="22" letter-spacing="4">MEET THE HUMAN BEHIND THE BUGS</text></g>
+<g transform="translate(155 52)" stroke="#211d1b" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+<path d="M76 86Q62 20 139 7Q225 -3 250 69L232 151Q199 183 135 174Q80 165 69 128Z" fill="#f2c49e"/>
+<path d="M70 104Q45 37 108 17Q125 -6 158 12Q194 -5 231 33Q258 62 234 111L215 84Q191 63 166 77Q135 55 113 83Q90 70 70 119Z" fill="#25201e"/>
+<path d="M96 117Q116 101 136 117M171 116Q191 100 211 117" fill="none" stroke-width="10"/>
+<ellipse cx="119" cy="134" rx="8" ry="12" fill="#211d1b" stroke="none"/><ellipse cx="191" cy="133" rx="8" ry="12" fill="#211d1b" stroke="none"/>
+<path d="M143 154Q168 175 194 151" fill="none" stroke-width="6"/>
+<path d="M73 182Q150 160 235 184L262 307Q157 331 45 305Z" fill="#e94b3c"/>
+<path d="M56 205L13 251L35 270L99 228M246 205L292 245L270 266L207 227" fill="none" stroke-width="18"/>
+<path d="M79 305L67 348L121 348L141 313M188 314L207 350L258 347L226 301" fill="#f7c83f"/>
+<path d="M63 350Q95 333 127 351L140 367H48ZM205 351Q237 333 264 351L281 368H204Z" fill="#fff"/>
 </g>
-<g transform="translate(250 47)" stroke="#211c1b" stroke-width="3"><rect x="0" y="0" width="63" height="59" rx="13" fill="#f7c83f"/><rect x="8" y="9" width="47" height="28" rx="8" fill="#1d2730"/><circle cx="21" cy="22" r="4" fill="#fff"/><circle cx="42" cy="22" r="4" fill="#fff"/><path d="M22 31Q31 37 42 31" fill="none" stroke="#fff"/><path d="M31 0V-11" fill="none"/><circle cx="31" cy="-15" r="5" fill="#e94436"/></g>
-<g font-family="Arial Black,Impact,sans-serif" font-weight="900" fill="#211c1b"><text x="24" y="345" font-size="18" letter-spacing="2">THE MISCHIEF MAKER</text></g>
-</svg>
+<g transform="translate(400 145)" stroke="#211d1b" stroke-width="6"><path d="M0 0L70 -35L58 14Z" fill="#f7c83f"/><path d="M5 5L76 55L35 52Z" fill="#e94b3c"/><text x="70" y="-35" font-family="Arial Black,Impact,sans-serif" font-size="45" fill="#211d1b" stroke="none">!</text></g>
+<g transform="translate(410 270)" stroke="#211d1b" stroke-width="5"><rect width="115" height="95" rx="22" fill="#f7c83f"/><rect x="13" y="16" width="89" height="48" rx="13" fill="#1e2730"/><circle cx="38" cy="38" r="7" fill="#fff4d6" stroke="none"/><circle cx="77" cy="38" r="7" fill="#fff4d6" stroke="none"/><path d="M40 52Q57 65 77 52" fill="none" stroke="#fff4d6" stroke-width="4"/><path d="M58 0V-20" fill="none"/><circle cx="58" cy="-26" r="8" fill="#e94b3c"/></g>
+<g font-family="Arial Black,Impact,sans-serif" font-size="22" font-weight="900" fill="#211d1b"><text x="28" y="400">CURIOUS MIND. QUESTIONABLE SLEEP SCHEDULE.</text></g></svg>
