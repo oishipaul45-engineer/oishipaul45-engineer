@@ -1,44 +1,39 @@
-<!-- OISHI PAUL | THE LITTLE WORLD README -->
-<div align="center">
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Oishi Paul — AI, design and full-stack development" />
+</p>
 
-<img src="./assets/robot-koi-world.svg" width="100%" alt="Oishi's little world: an original pocket robot and animated koi pond" />
+<table>
+<tr>
+<td width="34%" align="center" valign="middle">
+  <img src="assets/mascot.svg" width="250" alt="My original little robot sidekick" />
+</td>
+<td width="66%" valign="middle">
 
-### A curious mind, a tiny robot, and a pond full of ideas.
+### Hey, I'm Oishi.
 
-**AI & Data Science student · Creative developer · Full-stack builder · UI enthusiast**
+I'm an **AI & Data Science student, creative developer, and full-stack builder** from Kolkata, India.
 
-Kolkata, India 🇮🇳
+I enjoy the space where **engineering meets visual storytelling** — building useful products, expressive interfaces, and experiments that feel a little different.
 
-<a href="https://oishipaul.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-26394C?style=for-the-badge&labelColor=26394C&color=55C9B5" alt="Portfolio" /></a>
-<a href="https://github.com/oishipaul45-engineer?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-26394C?style=for-the-badge&labelColor=26394C&color=F18D72" alt="Projects" /></a>
-<a href="https://github.com/oishipaul45-engineer"><img src="https://img.shields.io/badge/SAY_HELLO-26394C?style=for-the-badge&labelColor=26394C&color=F6C94E" alt="GitHub" /></a>
+- **Building:** full-stack apps, AI-powered tools, and interactive web experiences.
+- **Exploring:** creative coding, 3D interfaces, and human-centred design.
+- **Creating:** Visual Umami, my design-focused creative initiative.
 
-<br/>
+*Build with intent. Make it worth remembering.*
 
-[ About ](#about-me) · [ Projects ](#project-galaxy) · [ Tech ](#tech-playground) · [ Activity ](#github-activity) · [ Visual Umami ](#visual-umami)
+<p>
+  <a href="https://oishipaul.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-FFD400?style=flat-square&labelColor=FFD400&color=FFD400" alt="Portfolio" /></a>
+  <a href="https://github.com/oishipaul45-engineer?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-FFD400?style=flat-square&labelColor=FFD400&color=FFD400" alt="Projects" /></a>
+  <a href="https://github.com/oishipaul45-engineer"><img src="https://img.shields.io/badge/GITHUB-FFD400?style=flat-square&labelColor=FFD400&color=FFD400" alt="GitHub" /></a>
+</p>
 
-</div>
+</td>
+</tr>
+</table>
 
----
-
-## About Me
-
-Hey, I'm **Oishi**. I like building digital experiences that feel thoughtful, playful, and genuinely useful.
-
-I move between frontend engineering, full-stack development, AI experiments, and visual design. Sometimes that means a practical community product; sometimes it means an interface with a little more imagination than expected.
-
-- **I build:** interactive web experiences, full-stack applications, and AI-powered tools.
-- **I explore:** creative coding, 3D interfaces, human-centred design, and data.
-- **I enjoy:** hackathons, ambitious prototypes, and turning unusual ideas into working software.
-- **I create with:** Visual Umami — my design-focused creative initiative.
-
-*My rule: make it work beautifully, and make the experience worth remembering.*
-
-<div align="center">
-
-`DESIGN WITH INTENT` · `BUILD WITH CURIOSITY` · `KEEP EXPERIMENTING`
-
-</div>
+<p align="center">
+  <img src="assets/pond.svg" width="100%" alt="A quiet koi pond, refreshed daily from GitHub activity" />
+</p>
 
 ---
 
