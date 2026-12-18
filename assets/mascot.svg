@@ -1,19 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="380" viewBox="0 0 360 380">
-<circle cx="180" cy="190" r="165" fill="#FFD400" stroke="#111" stroke-width="3"/>
-<circle cx="180" cy="190" r="153" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="2 9"/>
-<ellipse cx="180" cy="346" rx="95" ry="9" fill="#111" opacity=".18"/>
-<g transform="translate(0 8)">
- <path d="M125 126q-15-16-12-39l18-13 19 21M198 95l19-21 18 13q3 22-12 39" fill="#f7f4ed" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
- <rect x="112" y="92" width="136" height="110" rx="29" fill="#f7f4ed" stroke="#111" stroke-width="7"/>
- <rect x="129" y="111" width="102" height="59" rx="17" fill="#111"/>
- <circle cx="158" cy="139" r="9" fill="#FFD400"/><circle cx="202" cy="139" r="9" fill="#FFD400"/>
- <path d="M161 157q19 13 38 0" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
- <path d="M180 92V68" stroke="#111" stroke-width="7" stroke-linecap="round"/><circle cx="180" cy="58" r="11" fill="#ff6b2c" stroke="#111" stroke-width="5"/>
- <circle cx="106" cy="146" r="11" fill="#ff6b2c" stroke="#111" stroke-width="5"/><circle cx="254" cy="146" r="11" fill="#ff6b2c" stroke="#111" stroke-width="5"/>
- <rect x="138" y="203" width="84" height="88" rx="16" fill="#FFD400" stroke="#111" stroke-width="7"/>
- <rect x="158" y="220" width="44" height="20" rx="5" fill="#fff" stroke="#111" stroke-width="3"/>
- <circle cx="166" cy="266" r="4" fill="#111"/><circle cx="194" cy="266" r="4" fill="#111"/>
- <path d="M138 226q-25 8-30 34m114-34q25-8 30-34M162 291v20m36-20v20" fill="none" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+<rect width="360" height="360" rx="18" fill="#fff4d6"/>
+<path d="M0 0H360V360H0Z" fill="none" stroke="#211c1b" stroke-width="3"/>
+<g fill="#f7c83f" opacity=".65"><circle cx="46" cy="48" r="28"/><circle cx="309" cy="300" r="34"/></g>
+<g transform="translate(49 27)" stroke="#211c1b" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M63 80Q53 31 104 17Q154 2 190 34Q215 53 199 95L187 119H75Z" fill="#26201e" stroke-width="7"/>
+ <path d="M77 93Q82 54 127 51Q171 51 191 91L184 156Q171 186 130 188Q87 182 76 153Z" fill="#f4c8a0" stroke-width="6"/>
+ <path d="M93 108Q109 97 124 108M146 107Q162 96 178 108" fill="none" stroke-width="8"/>
+ <ellipse cx="109" cy="122" rx="6" ry="9" fill="#211c1b" stroke="none"/><ellipse cx="162" cy="121" rx="6" ry="9" fill="#211c1b" stroke="none"/>
+ <path d="M125 145Q146 161 166 144" fill="none" stroke-width="5"/>
+ <path d="M68 188Q129 169 197 189L220 280Q144 305 47 279Z" fill="#e94436" stroke-width="7"/>
+ <path d="M54 210L23 247L39 263L83 231M202 210L237 243L220 260L181 232" fill="none" stroke-width="15"/>
+ <path d="M81 283L75 309L113 309L123 287M160 288L173 310L210 309L194 280" fill="#f7c83f" stroke-width="6"/>
+ <path d="M74 311Q91 301 118 313L125 324H64ZM172 313Q198 301 218 313L229 325H173Z" fill="#fff" stroke-width="5"/>
 </g>
-<g transform="rotate(-10 70 96)"><rect x="25" y="76" width="90" height="40" rx="8" fill="#fff" stroke="#111" stroke-width="3"/><text x="70" y="103" text-anchor="middle" font-size="18" font-weight="700" fill="#111" font-family="monospace">&lt;/&gt;</text></g>
+<g transform="translate(250 47)" stroke="#211c1b" stroke-width="3"><rect x="0" y="0" width="63" height="59" rx="13" fill="#f7c83f"/><rect x="8" y="9" width="47" height="28" rx="8" fill="#1d2730"/><circle cx="21" cy="22" r="4" fill="#fff"/><circle cx="42" cy="22" r="4" fill="#fff"/><path d="M22 31Q31 37 42 31" fill="none" stroke="#fff"/><path d="M31 0V-11" fill="none"/><circle cx="31" cy="-15" r="5" fill="#e94436"/></g>
+<g font-family="Arial Black,Impact,sans-serif" font-weight="900" fill="#211c1b"><text x="24" y="345" font-size="18" letter-spacing="2">THE MISCHIEF MAKER</text></g>
 </svg>
