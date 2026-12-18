@@ -1,49 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="310" viewBox="0 0 1100 310">
-<defs>
- <pattern id="halftone" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.35" fill="#211c1b" opacity=".18"/></pattern>
- <pattern id="blueDots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" opacity=".22"/></pattern>
-</defs>
-<rect width="1100" height="310" rx="8" fill="#fff4d6"/>
-<path d="M0 0H1100V310H0Z" fill="url(#halftone)"/>
-<path d="M0 0H690L610 310H0Z" fill="#fff4d6"/>
-<path d="M700 0H1100V310H620Z" fill="#1e4c78"/>
-<path d="M700 0H1100V310H620Z" fill="url(#blueDots)"/>
-<path d="M0 267L1100 222V310H0Z" fill="#e94436"/>
-<path d="M0 267L1100 222V234L0 279Z" fill="#f7c83f"/>
-<g font-family="Arial Black,Impact,sans-serif" font-weight="900">
- <text x="54" y="75" fill="#e94436" font-size="20" letter-spacing="5">THE LITTLE CHAOS LAB</text>
- <text x="48" y="166" fill="#201b1a" font-size="100" letter-spacing="-6">OISHI!</text>
- <text x="55" y="207" fill="#1e4c78" font-size="23" letter-spacing="3">DESIGNING THINGS. BREAKING THE BORING.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.6" fill="#25201e" opacity=".18"/></pattern><pattern id="blue" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" opacity=".18"/></pattern></defs>
+<rect width="1200" height="390" rx="16" fill="#fff4d6"/><rect width="1200" height="390" rx="16" fill="url(#dots)"/>
+<path d="M0 0H760L690 390H0Z" fill="#f7c83f"/><path d="M0 0H760L690 390H0Z" fill="url(#dots)"/>
+<path d="M790 0H1200V390H700Z" fill="#22527a"/><path d="M790 0H1200V390H700Z" fill="url(#blue)"/>
+<path d="M0 320L1200 270V390H0Z" fill="#e94b3c"/><path d="M0 320L1200 270V285L0 335Z" fill="#211d1b"/>
+<g font-family="Arial Black,Impact,sans-serif" font-weight="900"><text x="62" y="67" font-size="22" letter-spacing="6" fill="#211d1b">A COMIC-BOOK KIND OF DEVELOPER</text><text x="48" y="193" font-size="142" letter-spacing="-8" fill="#211d1b">OISHI!</text><text x="62" y="244" font-size="27" letter-spacing="2" fill="#22527a">I MAKE THE INTERNET LESS BORING.</text></g>
+<g transform="translate(58 284)" font-family="monospace" font-size="17" font-weight="bold" letter-spacing="3" fill="#fff4d6"><text>CODE</text><circle cx="91" cy="-6" r="4" fill="#f7c83f"/><text x="111">DESIGN</text><circle cx="231" cy="-6" r="4" fill="#f7c83f"/><text x="251">MISCHIEF</text></g>
+<!-- original mischievous cartoon kid -->
+<g transform="translate(805 28)" stroke="#211d1b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 76Q68 18 135 10Q207 0 233 57L218 133Q190 166 132 158Q83 151 73 119Z" fill="#f2c49e"/>
+<path d="M76 95Q49 34 105 19Q120 -1 151 12Q186 -5 218 30Q248 55 222 101L204 76Q181 57 160 69Q132 50 113 76Q92 65 76 111Z" fill="#25201e"/>
+<path d="M102 104Q119 92 136 104M166 103Q184 90 202 104" fill="none" stroke-width="9"/>
+<ellipse cx="120" cy="119" rx="7" ry="10" fill="#211d1b" stroke="none"/><ellipse cx="185" cy="118" rx="7" ry="10" fill="#211d1b" stroke="none"/>
+<path d="M142 139Q164 157 188 137" fill="none" stroke-width="5"/>
+<path d="M83 165Q150 145 221 166L244 265Q157 290 57 263Z" fill="#e94b3c"/>
+<path d="M70 185L29 225L48 246L105 212M226 185L268 215L250 238L205 210" fill="none" stroke-width="17"/>
+<path d="M84 264L75 318L121 318L137 273M183 274L201 319L246 316L218 261" fill="#f7c83f"/>
+<path d="M72 320Q101 306 127 322L137 336H60ZM199 321Q229 307 252 321L267 337H198Z" fill="#fff4d6"/>
 </g>
-<g transform="translate(55 232)" font-family="monospace" font-weight="bold" font-size="13" fill="#fff4d6" letter-spacing="2">
- <text x="0" y="0">CODE</text><circle cx="55" cy="-5" r="3" fill="#f7c83f"/><text x="68" y="0">CURIOSITY</text><circle cx="183" cy="-5" r="3" fill="#f7c83f"/><text x="196" y="0">A LITTLE MISCHIEF</text>
-</g>
-<!-- original Shinchan-inspired character: red tee, yellow shorts, expressive eyebrows -->
-<g transform="translate(740 20)" stroke="#211c1b" stroke-linejoin="round" stroke-linecap="round">
- <path d="M93 32Q100 8 138 10Q178 8 190 38L184 73Q171 91 144 91Q111 88 94 70Z" fill="#f4c8a0" stroke-width="5"/>
- <path d="M94 43Q87 12 117 9Q126 -2 146 7Q168 -3 184 20Q197 29 187 52L178 42Q167 30 154 35Q137 23 124 38Q108 31 98 55Z" fill="#26201e" stroke-width="5"/>
- <path d="M109 52Q122 44 133 52M151 51Q164 43 177 51" fill="none" stroke-width="7"/>
- <ellipse cx="125" cy="62" rx="5" ry="7" fill="#211c1b" stroke="none"/><ellipse cx="164" cy="62" rx="5" ry="7" fill="#211c1b" stroke="none"/>
- <path d="M138 73Q151 82 164 72" fill="none" stroke-width="4"/>
- <path d="M107 89Q142 77 179 91L207 163Q179 180 94 165Z" fill="#e94436" stroke-width="6"/>
- <path d="M104 103L76 139L90 150L119 127M184 103L211 131L198 146L174 127" fill="none" stroke-width="15"/>
- <path d="M105 164L194 164L205 224Q178 238 97 224Z" fill="#f7c83f" stroke-width="6"/>
- <path d="M111 222L105 254L139 254L149 226M174 226L183 254L216 254L197 220" fill="#f4c8a0" stroke-width="6"/>
- <path d="M103 257Q119 246 143 257L146 268H95ZM181 257Q200 245 221 256L231 268H181Z" fill="#fff4d6" stroke-width="5"/>
- <path d="M88 94Q75 82 70 96M191 89Q207 78 214 93" fill="none" stroke-width="5"/>
-</g>
-<!-- small original robot sidekick -->
-<g transform="translate(952 171)" stroke="#211c1b" stroke-width="4" stroke-linejoin="round">
- <rect x="0" y="0" width="82" height="77" rx="17" fill="#f7c83f"/>
- <rect x="10" y="12" width="62" height="35" rx="10" fill="#1d2730"/>
- <circle cx="28" cy="29" r="5" fill="#fff4d6" stroke="none"/><circle cx="54" cy="29" r="5" fill="#fff4d6" stroke="none"/>
- <path d="M29 40Q41 47 54 40" fill="none" stroke="#fff4d6" stroke-width="3"/>
- <path d="M41 0V-12" fill="none"/><circle cx="41" cy="-17" r="6" fill="#e94436"/>
- <path d="M16 77L10 91M66 77L72 91" fill="none" stroke-width="6"/>
-</g>
-<g fill="#f7c83f" stroke="#211c1b" stroke-width="3">
- <path d="M645 46l8 19 20 8-20 8-8 20-8-20-20-8 20-8Z"/>
- <path d="M1030 35l5 12 13 5-13 5-5 13-5-13-13-5 13-5Z"/>
-</g>
-<g font-family="monospace" font-size="12" font-weight="bold" fill="#fff4d6" letter-spacing="2"><text x="735" y="292">OISHI PAUL / CREATIVE DEVELOPER</text></g>
-</svg>
+<g transform="translate(1030 214)" stroke="#211d1b" stroke-width="5"><rect width="100" height="86" rx="20" fill="#f7c83f"/><rect x="12" y="14" width="76" height="43" rx="12" fill="#1e2730"/><circle cx="34" cy="33" r="6" fill="#fff4d6" stroke="none"/><circle cx="66" cy="33" r="6" fill="#fff4d6" stroke="none"/><path d="M35 47Q50 57 66 47" fill="none" stroke="#fff4d6" stroke-width="4"/><path d="M50 0V-17" fill="none"/><circle cx="50" cy="-23" r="8" fill="#e94b3c"/></g>
+<g fill="#f7c83f" stroke="#211d1b" stroke-width="4"><path d="M738 65l12 27 29 12-29 12-12 29-12-29-29-12 29-12Z"/><path d="M1110 54l8 18 19 8-19 8-8 19-8-19-19-8 19-8Z"/></g>
+<g font-family="monospace" font-size="15" font-weight="bold" fill="#fff4d6" letter-spacing="3"><text x="765" y="366">KOLKATA · AI · FULL-STACK · UI/UX</text></g></svg>
