@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270">
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#171717" opacity=".24"/></pattern></defs>
+<rect width="1000" height="270" fill="#FFD400"/>
+<path d="M625 0H1000V270H565Z" fill="#111"/>
+<path d="M625 0H1000V270H565Z" fill="url(#dots)"/>
+<path d="M600 0h18l-60 270h-18Z" fill="#fff"/>
+<g font-family="Arial Black,Impact,sans-serif" font-weight="900">
+ <text x="54" y="112" font-size="76" fill="#111" letter-spacing="-3">OISHI</text>
+ <text x="54" y="188" font-size="76" fill="#111" letter-spacing="-3">PAUL</text>
+ <rect x="55" y="211" width="330" height="30" fill="#111"/>
+ <text x="69" y="233" font-family="monospace" font-size="15" font-weight="700" letter-spacing="4" fill="#FFD400">AI · DESIGN · FULL-STACK</text>
+</g>
+<g transform="translate(700 18)">
+ <circle cx="135" cy="118" r="116" fill="#FFD400" stroke="#fff" stroke-width="5"/>
+ <circle cx="135" cy="118" r="108" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="2 9"/>
+ <ellipse cx="135" cy="224" rx="65" ry="7" fill="#111" opacity=".22"/>
+ <path d="M91 108q-7-12-5-25l12-9 12 14M167 88l13-14 12 10q1 14-7 24" fill="#f7f4ed" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+ <rect x="83" y="80" width="104" height="84" rx="22" fill="#f7f4ed" stroke="#111" stroke-width="5"/>
+ <rect x="96" y="94" width="78" height="45" rx="13" fill="#111"/>
+ <circle cx="119" cy="116" r="7" fill="#FFD400"/><circle cx="151" cy="116" r="7" fill="#FFD400"/>
+ <path d="M121 130q14 9 28 0" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+ <path d="M135 80V62" stroke="#111" stroke-width="5" stroke-linecap="round"/><circle cx="135" cy="56" r="8" fill="#ff6b2c" stroke="#111" stroke-width="3"/>
+ <circle cx="78" cy="119" r="8" fill="#ff6b2c" stroke="#111" stroke-width="3"/><circle cx="192" cy="119" r="8" fill="#ff6b2c" stroke="#111" stroke-width="3"/>
+ <rect x="104" y="164" width="62" height="43" rx="10" fill="#FFD400" stroke="#111" stroke-width="5"/>
+ <rect x="120" y="175" width="30" height="12" rx="3" fill="#fff" stroke="#111" stroke-width="2"/>
+ <path d="M117 207v12m36-12v12" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+ <path d="M88 171l-17 19m101-19 18 19" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+ <rect x="18" y="17" width="70" height="28" rx="4" fill="#fff" stroke="#111" stroke-width="2" transform="rotate(-8 18 17)"/>
+ <text x="53" y="37" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="13" fill="#111" transform="rotate(-8 53 37)">&lt;/&gt;</text>
+ <path d="M250 57l7 16 17 7-17 7-7 17-7-17-17-7 17-7Z" fill="#fff"/>
+</g>
+<text x="664" y="258" font-family="monospace" font-size="12" fill="#fff" letter-spacing="3">BUILT WITH CURIOSITY</text>
+</svg>
