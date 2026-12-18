@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Oishi Paul — AI, design and full-stack development" />
+  <img src="assets/banner.svg" width="100%" alt="Oishi Paul — Shinchan-inspired creative developer profile" />
 </p>
 
 <table>
 <tr>
 <td width="34%" align="center" valign="middle">
-  <img src="assets/mascot.svg" width="250" alt="My original little robot sidekick" />
+  <img src="assets/mascot.svg" width="250" alt="My Shinchan-inspired character and tiny robot sidekick" />
 </td>
 <td width="66%" valign="middle">
 
@@ -13,13 +13,13 @@
 
 I'm an **AI & Data Science student, creative developer, and full-stack builder** from Kolkata, India.
 
-I enjoy the space where **engineering meets visual storytelling** — building useful products, expressive interfaces, and experiments that feel a little different.
+I like building things with the energy of a Shinchan episode: curious, colourful, a little chaotic, and never boring. I work where **engineering meets visual storytelling** — making useful products and expressive interfaces.
 
 - **Building:** full-stack apps, AI-powered tools, and interactive web experiences.
 - **Exploring:** creative coding, 3D interfaces, and human-centred design.
 - **Creating:** Visual Umami, my design-focused creative initiative.
 
-*Build with intent. Make it worth remembering.*
+*A little mischief. A lot of making.*
 
 <p>
   <a href="https://oishipaul.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-FFD400?style=flat-square&labelColor=FFD400&color=FFD400" alt="Portfolio" /></a>
@@ -32,7 +32,7 @@ I enjoy the space where **engineering meets visual storytelling** — building u
 </table>
 
 <p align="center">
-  <img src="assets/pond.svg" width="100%" alt="A quiet koi pond, refreshed daily from GitHub activity" />
+  <img src="assets/pond.svg" width="100%" alt="My after-school garden pond with koi animation" />
 </p>
 
 ---
